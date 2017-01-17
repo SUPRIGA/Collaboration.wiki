@@ -10,7 +10,7 @@
 * Spring MVC supports three different types of mapping request URIs to controllers: annotation, name conventions and explicit mappings.
 * Requests are processed by the Controller and the response is returned to the DispatcherServlet which then dispatches to the view.
 
-###Difference Between RestController and Controller: 
+###Difference Between **RestController and Controller**: 
 
 * Spring’s annotation based MVC framework simplifies the process of creating RESTful web services. 
 * The key difference between a traditional Spring MVC controller and the RESTful web service controller is the way the HTTP response body is created. 
