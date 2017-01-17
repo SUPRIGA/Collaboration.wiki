@@ -19,5 +19,5 @@
 ### Using the @RestController Annotation (RESTfull WebServices):
 ![RESTCONTROLLER](https://github.com/SUPRIGA/Collaboration/blob/master/CollaborationFrontEnd/src/main/webapp/image/REST%20CONTROLLER.png)
 
-
+###Using the @ResponseBody Annotation
 ![controller](https://github.com/SUPRIGA/Collaboration/blob/master/CollaborationFrontEnd/src/main/webapp/image/controller.png)
