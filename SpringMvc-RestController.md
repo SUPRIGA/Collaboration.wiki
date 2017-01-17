@@ -15,3 +15,6 @@
 * Spring’s annotation based MVC framework simplifies the process of creating RESTful web services. 
 * The key difference between a traditional Spring MVC controller and the RESTful web service controller is the way the HTTP response body is created. 
 * While the traditional MVC controller relies on the View technology, the RESTful web service controller simply returns the object and the object data is written directly to the HTTP response as JSON/XML. 
+
+###RESTfull WebServices:
+![RESTCONTROLLER](https://github.com/SUPRIGA/Collaboration/blob/master/CollaborationFrontEnd/src/main/webapp/image/REST%20CONTROLLER.png)
