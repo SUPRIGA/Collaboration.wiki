@@ -21,7 +21,7 @@ AngularJS extends HTML attributes with Directives, and binds data to HTML with E
 * The ng-controller directive defines the application controller.
 * A controller is a JavaScript Object, created by a standard JavaScript object constructor.
 
-AngularJS Scope:
+##AngularJS Scope:
 * The scope is the binding part between the HTML (view) and the JavaScript (controller).
 * The scope is an object with the available properties and methods.
 * The scope is available for both the view and the controller.
